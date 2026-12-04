@@ -452,8 +452,8 @@ void XImlib2Image::pressImage(){
 	    XGCValues values;
 	    values.function = GXinvert;
 	    values.fill_style =  FillSolid;
-	    values.background =  WhitePixel(display, depth);
-	    values.foreground =  BlackPixel(display, depth);
+	    values.background =  WhitePixel(display, screen);
+	    values.foreground =  BlackPixel(display, screen);
 
             Pixmap pixmap = XCreatePixmap(display, window, width, height, depth);
 	    GC gcPress = XCreateGC(display, pixmap, GCFillStyle | GCFunction| GCForeground | GCBackground, &values);
